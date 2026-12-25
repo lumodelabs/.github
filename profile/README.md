@@ -5,22 +5,16 @@
 
 ## We show what’s hidden.
 
-Lumode is a software studio. We are strongest in blockchain and zero-knowledge, and we also build web and mobile products. From the first call to launch, you talk to the founders.
+Lumode is a software studio. Our strongest area is blockchain and zero-knowledge, and we also build web and mobile products.
+
+We build for blockchain teams, ecosystem foundations, and companies that need custom software. From the first call to launch, you talk directly to the founders.
 
 ### What we build
 
 - **Blockchain.** Smart contracts, zkApps, and the services that read on-chain data.
-- **Tools.** Testing, releases and code generation, so nobody does the same work twice.
-- **Web.** Dashboards, marketplaces and internal tools that catch mistakes before your users see them.
-- **Mobile.** iOS and Android from one codebase. It keeps working offline and syncs when the signal is back.
-
-### Premortem
-
-Our first product runs a Mina transaction before you send it and shows why it would fail. It is in closed test. [Write to us](mailto:hello@lumode.io) if you want to try it.
-
-### Before Lumode
-
-We won first place in the RISE Chain track at ETHIstanbul 2025 with Cryptle, a word game on a blockchain where nobody can read your guess early. We also took ENS prizes at ETHGlobal Prague and ETHRome.
+- **Developer tools.** Testing, releases and code generation.
+- **Web.** Dashboards, marketplaces and internal tools.
+- **Mobile.** iOS and Android apps from one codebase.
 
 ### Three founders
 
@@ -32,6 +26,6 @@ We won first place in the RISE Chain track at ETHIstanbul 2025 with Cryptle, a w
 
 ### Write to us
 
-Tell us what it should do. We reply within two working days.
+Have a project in mind? We reply within two working days.
 
 [lumode.io](https://lumode.io) · [hello@lumode.io](mailto:hello@lumode.io) · [LinkedIn](https://www.linkedin.com/company/lumodelabs)
