@@ -5,7 +5,7 @@
 
 ## We show what’s hidden.
 
-Lumode is a three-person software studio. We are strongest in blockchain and zero-knowledge, and we also build web and mobile products. From the first call to launch, you talk to the founders.
+Lumode is a software studio. We are strongest in blockchain and zero-knowledge, and we also build web and mobile products. From the first call to launch, you talk to the founders.
 
 ### What we build
 
@@ -22,7 +22,7 @@ Our first product runs a Mina transaction before you send it and shows why it wo
 
 We won first place in the RISE Chain track at ETHIstanbul 2025 with Cryptle, a word game on a blockchain where nobody can read your guess early. We also took ENS prizes at ETHGlobal Prague and ETHRome.
 
-### Founders
+### Three founders
 
 | | |
 | --- | --- |
@@ -34,4 +34,4 @@ We won first place in the RISE Chain track at ETHIstanbul 2025 with Cryptle, a w
 
 Tell us what it should do. We reply within two working days.
 
-[lumode.io](https://lumode.io) · [hello@lumode.io](mailto:hello@lumode.io)
+[lumode.io](https://lumode.io) · [hello@lumode.io](mailto:hello@lumode.io) · [LinkedIn](https://www.linkedin.com/company/lumodelabs)
